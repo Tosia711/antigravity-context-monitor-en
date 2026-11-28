@@ -1,0 +1,12 @@
+{
+  "context-monitor": {
+    "enabled": true,
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node hooks/check_context.mjs",
+        "timeout": 10
+      }
+    ]
+  }
+}

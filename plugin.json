@@ -1,0 +1,18 @@
+{
+  "name": "context-monitor",
+  "displayName": "Context Monitor",
+  "version": "1.0.0",
+  "description": "Real-time context window token monitor for every Antigravity conversation: live side-pane dashboard, zero-token PreInvocation hook alerts, and a handoff summary skill.",
+  "author": {
+    "name": "Tosia711",
+    "url": "https://github.com/Tosia711"
+  },
+  "homepage": "https://github.com/Tosia711/antigravity-context-monitor-en",
+  "repository": "https://github.com/Tosia711/antigravity-context-monitor-en",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Open the Context Monitor side-pane dashboard",
+    "Show context window usage across all my recent conversations",
+    "Summarize this session into a handoff prompt for a new conversation"
+  ]
+}
